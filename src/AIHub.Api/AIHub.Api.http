@@ -1,0 +1,5 @@
+@src/AIHub.Api/AIHub.Api.http
+
+### Health check
+GET {{AIHub.Api_HostAddress}}/health
+Accept: application/json
